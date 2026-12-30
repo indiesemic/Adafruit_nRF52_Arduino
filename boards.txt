@@ -6,7 +6,7 @@ menu.debug_output=Debug Port
 # -----------------------------------
 # EVK-ISC-nRF52832-A
 # -----------------------------------
-isc52832.name= Indiesemic > EVK-ISC-nRF52832-A
+isc52832.name=EVK-ISC-nRF52832-A
 
 # VID/PID for Bootloader, Arduino & CircuitPython
 
